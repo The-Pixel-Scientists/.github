@@ -28,12 +28,14 @@ open-source suite of tools for funders, foundations and charities. Each tool
 stands on its own, so an organisation can use one or switch on several, and
 every tool runs on one shared platform.
 
-- **Fairfold Grants** is the first, in development. Its first milestone is a
-  complete funding round on synthetic data, and it is not yet ready for real
-  data.
-- The aim is for every tool to launch in 2027. Each has a folder in
-  [`modules/`](https://github.com/The-Pixel-Scientists/Fairfold/tree/main/modules)
-  that says what it will do.
+- **Fairfold Grants** is the first. It has run a complete funding round on
+  synthetic data since October 2026, and five more tools (CRM, Due
+  Diligence, Forms, Data Protection and Reporting) now have first versions
+  beside it. None of it is ready for real data yet.
+- The first live round is planned for March 2027, after independent
+  security and accessibility testing, and every tool by the end of 2027.
+  The [roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md)
+  says when.
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
 
@@ -43,6 +45,8 @@ When you want help running them, you work with the people who built them.
 
 - Website: [thepixelscientists.com](https://thepixelscientists.com)
 - Fairfold on the website: [thepixelscientists.com/#suite](https://thepixelscientists.com/#suite)
+- Fairfold's own site: [fairfold.org.uk](https://fairfold.org.uk)
+- Try the Fairfold demo: [demo.fairfold.org.uk](https://demo.fairfold.org.uk)
 - Fairfold on GitHub: [The-Pixel-Scientists/Fairfold](https://github.com/The-Pixel-Scientists/Fairfold)
 - Email: [info@thepixelscientists.com](mailto:info@thepixelscientists.com)
 
