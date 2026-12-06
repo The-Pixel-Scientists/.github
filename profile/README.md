@@ -46,6 +46,7 @@ When you want help running them, you work with the people who built them.
 - Website: [thepixelscientists.com](https://thepixelscientists.com)
 - Fairfold on the website: [thepixelscientists.com/#suite](https://thepixelscientists.com/#suite)
 - Fairfold's own site: [fairfold.org.uk](https://fairfold.org.uk)
+- Try the Fairfold demo: [demo.fairfold.org.uk](https://demo.fairfold.org.uk)
 - Fairfold on GitHub: [The-Pixel-Scientists/Fairfold](https://github.com/The-Pixel-Scientists/Fairfold)
 - Email: [info@thepixelscientists.com](mailto:info@thepixelscientists.com)
 
