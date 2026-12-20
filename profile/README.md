@@ -34,8 +34,7 @@ every tool runs on one shared platform.
   beside it. None of it is ready for real data yet.
 - The first live round is planned for March 2027, after independent
   security and accessibility testing, and every tool by the end of 2027.
-  The [roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md)
-  says when.
+  [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
 
@@ -52,9 +51,9 @@ style. It is for people who use SPSS, jamovi or JASP today.
   against R, and every result comes with a Python script that reproduces it.
 - It installs from one file, works offline, and your data never leaves your
   computer. No accounts, no telemetry and no AI features.
-- Tally is in development, with v1.0 planned for 11 June 2027. The
-  [roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md)
-  says when. Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
+- Tally is in development, with v1.0 planned for 11 June 2027.
+  [View the roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md).
+  Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
 
 ## Links
 
