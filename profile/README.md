@@ -55,6 +55,25 @@ use SPSS, jamovi or JASP today.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md).
   Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
 
+## Quoin
+
+[Quoin](https://github.com/The-Pixel-Scientists/Quoin) is our open-source
+writer and page-layout app for Windows, macOS and Linux, built on
+[Typst](https://typst.app). It feels like a word processor and grows into
+page layout.
+
+- Write with styles, footnotes, maths, citations and cross-references, then
+  lay pages out with templates and free frames. Numbers, tables and charts
+  can read straight from CSV or JSON, so rerunning an analysis updates the
+  text.
+- Every document is plain Typst source in a folder, so nothing is locked in
+  a binary format and the history fits in git. Export to PDF (including
+  PDF/A and PDF/UA), Word, web page, LaTeX, PNG and SVG. No accounts, no
+  telemetry and no AI built in.
+- Quoin is in development, with v1.0 planned for 12 May 2028.
+  [View the roadmap](https://github.com/The-Pixel-Scientists/Quoin/blob/main/docs/ROADMAP.md).
+  Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
+
 ## Links
 
 - Website: [thepixelscientists.com](https://thepixelscientists.com)
@@ -63,6 +82,7 @@ use SPSS, jamovi or JASP today.
 - Try the Fairfold demo: [demo.fairfold.org.uk](https://demo.fairfold.org.uk)
 - Fairfold on GitHub: [The-Pixel-Scientists/Fairfold](https://github.com/The-Pixel-Scientists/Fairfold)
 - Tally on GitHub: [The-Pixel-Scientists/Tally](https://github.com/The-Pixel-Scientists/Tally)
+- Quoin on GitHub: [The-Pixel-Scientists/Quoin](https://github.com/The-Pixel-Scientists/Quoin)
 - Email: [info@thepixelscientists.com](mailto:info@thepixelscientists.com)
 
 The Pixel Scientists Ltd, company number 13389726.
