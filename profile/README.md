@@ -24,19 +24,16 @@ your question.
 ## Fairfold
 
 [Fairfold](https://github.com/The-Pixel-Scientists/Fairfold) is our
-open-source suite of tools for funders, foundations and charities. Each tool
-stands on its own, so an organisation can use one or switch on several, and
-every tool runs on one shared platform.
+open-source suite for funders, foundations and charities. Each tool stands
+on its own, so an organisation can run just CRM, just Grants, or switch on
+several, all on one shared platform.
 
-- **Fairfold Grants** is the first. It has run a complete funding round on
-  synthetic data since October 2026, and ten more tools now have first
-  versions beside it: CRM, Due Diligence, Forms, Data Protection,
-  Reporting, Payments, Impact, Governance, Communications and Integrations.
-  None of it is ready for real data yet.
-- v1.0 is planned for 8 January 2027: those eleven tools finished and
-  tested, as a signed release an organisation can install on its own
-  servers. Live use with real data follows independent security and
-  accessibility testing, and the remaining tools follow through 2027.
+- Eleven tools (Grants, CRM, Due Diligence, Forms, Data Protection,
+  Reporting, Payments, Impact, Governance, Communications and Integrations)
+  are on a [live demo](https://demo.fairfold.org.uk) now, on made-up data.
+- v1.0 is planned for 8 January 2027: a signed release any organisation can
+  host on its own servers and domain. Live use with real data follows
+  independent security and accessibility testing.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
