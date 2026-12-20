@@ -32,9 +32,8 @@ several, all on one shared platform.
   Reporting, Payments, Impact, Governance, Communications and Integrations)
   are on a [live demo](https://demo.fairfold.org.uk) now, on made-up data.
 - v1.0 is planned for 8 January 2027: a signed release any organisation can
-  host on its own servers and domain. The
-  [roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md)
-  says what comes when.
+  host on its own servers and domain.
+  [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
 
@@ -51,9 +50,9 @@ style. It is for people who use SPSS, jamovi or JASP today.
   against R, and every result comes with a Python script that reproduces it.
 - It installs from one file, works offline, and your data never leaves your
   computer. No accounts, no telemetry and no AI features.
-- Tally is in development, with v1.0 planned for 11 June 2027. The
-  [roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md)
-  says when. Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
+- Tally is in development, with v1.0 planned for 11 June 2027.
+  [View the roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md).
+  Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
 
 ## Links
 
