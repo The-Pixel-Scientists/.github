@@ -29,11 +29,14 @@ stands on its own, so an organisation can use one or switch on several, and
 every tool runs on one shared platform.
 
 - **Fairfold Grants** is the first. It has run a complete funding round on
-  synthetic data since October 2026, and five more tools (CRM, Due
-  Diligence, Forms, Data Protection and Reporting) now have first versions
-  beside it. None of it is ready for real data yet.
-- The first live round is planned for March 2027, after independent
-  security and accessibility testing, and every tool by the end of 2027.
+  synthetic data since October 2026, and ten more tools now have first
+  versions beside it: CRM, Due Diligence, Forms, Data Protection,
+  Reporting, Payments, Impact, Governance, Communications and Integrations.
+  None of it is ready for real data yet.
+- v1.0 is planned for 8 January 2027: those eleven tools finished and
+  tested, as a signed release an organisation can install on its own
+  servers. Live use with real data follows independent security and
+  accessibility testing, and the remaining tools follow through 2027.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
@@ -43,8 +46,8 @@ When you want help running them, you work with the people who built them.
 ## Tally
 
 [Tally](https://github.com/The-Pixel-Scientists/Tally) is our open-source
-desktop statistics app for Windows, macOS and Linux, built in the Fairfold
-style. It is for people who use SPSS, jamovi or JASP today.
+desktop statistics app for Windows, macOS and Linux. It is for people who
+use SPSS, jamovi or JASP today.
 
 - Open a data file, say what you want to find out, pick the variables, and
   get tables, charts and a plain sentence. It has 55 analyses, each checked
