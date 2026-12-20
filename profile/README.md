@@ -32,7 +32,8 @@ several, all on one shared platform.
   Reporting, Payments, Impact, Governance, Communications and Integrations)
   are on a [live demo](https://demo.fairfold.org.uk) now, on made-up data.
 - v1.0 is planned for 8 January 2027: a signed release any organisation can
-  host on its own servers and domain.
+  host on its own servers and domain. Live use with real data follows
+  independent security and accessibility testing.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
   feature-gated, and self-hosters get everything the managed service has.
@@ -42,8 +43,8 @@ When you want help running them, you work with the people who built them.
 ## Tally
 
 [Tally](https://github.com/The-Pixel-Scientists/Tally) is our open-source
-desktop statistics app for Windows, macOS and Linux, built in the Fairfold
-style. It is for people who use SPSS, jamovi or JASP today.
+desktop statistics app for Windows, macOS and Linux. It is for people who
+use SPSS, jamovi or JASP today.
 
 - Open a data file, say what you want to find out, pick the variables, and
   get tables, charts and a plain sentence. It has 55 analyses, each checked
