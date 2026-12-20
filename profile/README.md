@@ -41,6 +41,21 @@ every tool runs on one shared platform.
 
 When you want help running them, you work with the people who built them.
 
+## Tally
+
+[Tally](https://github.com/The-Pixel-Scientists/Tally) is our open-source
+desktop statistics app for Windows, macOS and Linux, built in the Fairfold
+style. It is for people who use SPSS, jamovi or JASP today.
+
+- Open a data file, say what you want to find out, pick the variables, and
+  get tables, charts and a plain sentence. It has 55 analyses, each checked
+  against R, and every result comes with a Python script that reproduces it.
+- It installs from one file, works offline, and your data never leaves your
+  computer. No accounts, no telemetry and no AI features.
+- Tally is in development, with v1.0 planned for 11 June 2027. The
+  [roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md)
+  says when. Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
+
 ## Links
 
 - Website: [thepixelscientists.com](https://thepixelscientists.com)
@@ -48,6 +63,7 @@ When you want help running them, you work with the people who built them.
 - Fairfold's own site: [fairfold.org.uk](https://fairfold.org.uk)
 - Try the Fairfold demo: [demo.fairfold.org.uk](https://demo.fairfold.org.uk)
 - Fairfold on GitHub: [The-Pixel-Scientists/Fairfold](https://github.com/The-Pixel-Scientists/Fairfold)
+- Tally on GitHub: [The-Pixel-Scientists/Tally](https://github.com/The-Pixel-Scientists/Tally)
 - Email: [info@thepixelscientists.com](mailto:info@thepixelscientists.com)
 
 The Pixel Scientists Ltd, company number 13389726.
