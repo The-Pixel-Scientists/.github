@@ -51,7 +51,8 @@ use SPSS, jamovi or JASP today.
   against R, and every result comes with a Python script that reproduces it.
 - It installs from one file, works offline, and your data never leaves your
   computer. No accounts, no telemetry and no AI features.
-- Tally is in development, with v1.0 planned for 11 June 2027.
+- Tally is in development, with a public beta planned for 12 February 2027
+  and v1.0 for 19 March 2027.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Tally/blob/main/docs/ROADMAP.md).
   Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
 
@@ -70,7 +71,7 @@ page layout.
   a binary format and the history fits in git. Export to PDF (including
   PDF/A and PDF/UA), Word, web page, LaTeX, PNG and SVG. No accounts, no
   telemetry and no AI built in.
-- Quoin is in development, with v1.0 planned for 12 May 2028.
+- Quoin is in development, with v1.0 planned for 10 September 2027.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Quoin/blob/main/docs/ROADMAP.md).
   Code is AGPL-3.0-or-later and documentation is CC BY 4.0.
 
