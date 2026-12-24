@@ -36,9 +36,9 @@ several, all on one shared platform.
   independent security and accessibility testing.
   [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
 - Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
-  feature-gated, and self-hosters get everything the managed service has.
+  feature-gated: everyone gets every tool and every feature.
 
-When you want help running them, you work with the people who built them.
+When you want help setting them up, you work with the people who built them.
 
 ## Tally
 
