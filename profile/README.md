@@ -47,8 +47,9 @@ desktop statistics app for Windows, macOS and Linux. It is for people who
 use SPSS, jamovi or JASP today.
 
 - Open a data file, say what you want to find out, pick the variables, and
-  get tables, charts and a plain sentence. It has 55 analyses, each checked
-  against R, and every result comes with a Python script that reproduces it.
+  get tables, charts and a plain sentence. It has 55 analyses, checked
+  against R apart from a few, such as decision trees and exponential
+  smoothing. Every result comes with a Python script that reproduces it.
 - It installs from one file, works offline, and your data never leaves your
   computer. No accounts, no telemetry and no AI features.
 - Tally is in development, with a public beta planned for 12 February 2027
