@@ -23,22 +23,25 @@ your question.
 
 ## Fairfold
 
-[Fairfold](https://github.com/The-Pixel-Scientists/Fairfold) is our
-open-source suite for funders, foundations and charities. Each tool stands
-on its own, so an organisation can run just CRM, just Grants, or switch on
-several, all on one shared platform.
+[Fairfold](https://fairfold.org.uk) is free, open-source grant management
+software. It runs a whole funding round for UK funders, from the first
+application to the final report: applications, checks, decisions, payments and
+reports. It is one suite of twenty-two tools for funders, foundations and
+charities, and an organisation can switch on one or several.
 
-- Eleven tools (Grants, CRM, Due Diligence, Forms, Data Protection,
-  Reporting, Payments, Impact, Governance, Communications and Integrations)
-  are on a [live demo](https://demo.fairfold.org.uk) now, on made-up data.
-- v1.0 is planned for 8 January 2027: a signed release any organisation can
-  host on its own servers and domain. Live use with real data follows
-  independent security and accessibility testing.
-  [View the roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md).
-- Code is AGPL-3.0-or-later and documentation is CC BY 4.0. Nothing is
-  feature-gated: everyone gets every tool and every feature.
+- **Try it.** The [live demo](https://demo.fairfold.org.uk) always runs the
+  latest release, on made-up data, with no sign-up.
+- **Have it for nothing.** Run it on your own server with every tool, every
+  feature and as many people as you like. Code is AGPL-3.0-or-later and
+  documentation is CC BY 4.0.
+- **Or have us do it.** We can set it up on your server, or host it for you on
+  a shared server or on one of your own.
+  [What it costs](https://fairfold.org.uk/#cost).
+- **No AI built in.** Bring your own agent, or don't.
 
-When you want help setting them up, you work with the people who built them.
+The code, and the
+[roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md),
+are on [GitHub](https://github.com/The-Pixel-Scientists/Fairfold).
 
 ## Tally
 
@@ -78,7 +81,7 @@ page layout.
 ## Links
 
 - Website: [thepixelscientists.com](https://thepixelscientists.com)
-- Fairfold on the website: [thepixelscientists.com/#suite](https://thepixelscientists.com/#suite)
+- Fairfold on the website: [thepixelscientists.com/fairfold](https://thepixelscientists.com/fairfold/)
 - Fairfold's own site: [fairfold.org.uk](https://fairfold.org.uk)
 - Try the Fairfold demo: [demo.fairfold.org.uk](https://demo.fairfold.org.uk)
 - Fairfold on GitHub: [The-Pixel-Scientists/Fairfold](https://github.com/The-Pixel-Scientists/Fairfold)
