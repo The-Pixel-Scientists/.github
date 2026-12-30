@@ -7,6 +7,11 @@
 
 **Substance is style. People, not programs.**
 
+We believe in people using products made for them, in the way they want to, not
+handed down from on high. Fairfold has no limit on seats. The code for
+Fairfold, Tally and Quoin is open, so anyone can read it, change it and pass it
+on.
+
 Insight scientists and data storytellers. Science is our background, with
 PhDs in immunology, physiology and human genetics, and we bring that rigour
 to all types of data. Data tells many stories. We find the one that answers
