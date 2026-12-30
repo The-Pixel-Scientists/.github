@@ -33,6 +33,24 @@ application to the final report: applications, checks, decisions, payments and
 reports. It is one suite of twenty-two tools for funders, foundations and
 charities, and an organisation can switch on one or several.
 
+What sets Fairfold apart:
+
+- **It's open source, and it's yours.** The code is public, the data is yours,
+  and you choose where it runs. Every feature is included, and there is no paid
+  edition.
+- **A full suite that works together.** Grants, checks, payments, CRM,
+  reporting, boards and more. Switch on the tools you need, and link the ones
+  you already have, such as Xero, Sage Intacct, QuickBooks Online and Mailchimp.
+- **Your choice of AI, or none.** There's none built in: the world has enough
+  AI models, so we didn't make another. Connect the one you prefer and let it
+  in where you see value, or leave it out. It can never score, award, reject or
+  pay.
+- **Built for data, by data professionals.** Everything talks to everything
+  cleanly, so analysis is easy and reporting is a dream. The audit log shows
+  who changed what, and when.
+
+Ways to start:
+
 - **Try it.** The [live demo](https://demo.fairfold.org.uk) always runs the
   latest release, on made-up data, with no sign-up.
 - **Have it for nothing.** Run it on your own server with every tool, every
@@ -41,7 +59,6 @@ charities, and an organisation can switch on one or several.
 - **Or have us do it.** We can set it up on your server, or host it for you on
   a shared server or on one of your own.
   [What it costs](https://fairfold.org.uk/#cost).
-- **No AI built in.** Bring your own agent, or don't.
 
 The code, and the
 [roadmap](https://github.com/The-Pixel-Scientists/Fairfold/blob/main/docs/ROADMAP.md),
