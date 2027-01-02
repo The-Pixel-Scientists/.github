@@ -1,0 +1,8 @@
+{
+  "name": "Gemini review",
+  "description": "Gemini reviews each pull request once and posts its advice as a comment. Needs the GEMINI_API_KEY secret.",
+  "iconName": "octicon code-review",
+  "categories": [
+    "Code review"
+  ]
+}
